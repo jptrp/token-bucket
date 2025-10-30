@@ -1,0 +1,64 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Editor directories and files
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# dotenv
+.env
+.env.*
+
+# mypy
+.mypy_cache/
+
+# pipenv
+Pipfile.lock
+
+# Pyre/pyright
+typings/
+
+# Local project logs and temporary files
+*.log
+
+# Byte-compiled / optimized / DLL files - distribution
+*.egg
+
+# Ignore coverage html report directory if generated
+htmlcov/
