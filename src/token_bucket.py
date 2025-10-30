@@ -13,7 +13,10 @@ class TokenBucket:
     __slots__ = ("capacity", "fill_rate", "tokens", "last_refill", "clock")
 
     def __init__(
-        self, capacity: float, fill_rate: float, clock: Callable[[], float] = time.time
+        self,
+        capacity: float,
+        fill_rate: float,
+        clock: Callable[[], float] = time.time,
     ) -> None:
         if capacity <= 0:
             raise ValueError("capacity must be > 0")
@@ -31,7 +34,7 @@ class TokenBucket:
             return
         added = elapsed * self.fill_rate
         new_tokens = self.tokens + added
-        self.tokens = new_tokens if new_tokens <= self.capacity else self.capacity
+        self.tokens = min(new_tokens, self.capacity)
         self.last_refill = now
 
     def allow(self, tokens: float = 1.0) -> bool:
